@@ -9,7 +9,6 @@ This guide walks you through creating AWS credentials so Nar can deploy to your 
 ## What You'll Need
 
 - An AWS account ([create one here](https://aws.amazon.com) if you don't have one)
-- Your laptop
 
 ---
 
