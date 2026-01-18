@@ -1,22 +1,8 @@
 # Nar Documentation
 
-Deploy full-stack applications to your AWS account with one click.
+## Before You Init
 
----
-
-## Getting Started
-
-1. **[AWS Setup](AWS-Setup)** — Create an AWS account and configure credentials
-2. Install Nar from the VS Code marketplace
-3. Open a vertical and click Deploy
-
----
-
-## Guides
-
-- **[AWS Setup](AWS-Setup)** — First-time AWS configuration
-
----
+- **[AWS Setup](AWS-Setup)** — Configure AWS credentials on your laptop
 
 ## Need Help?
 
